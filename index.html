@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=6">
+  <link rel="stylesheet" href="assets/css/site.css?v=7">
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -33,6 +33,7 @@
     "description": "An advanced professional education and credentialing institute that develops firsthand clinical understanding and stronger professional judgment in the people who shape healthcare environments."
   }
   </script>
+  <script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -40,7 +41,7 @@
   <header class="site-head">
     <div class="wrap site-head__in">
       <a class="lockup" href="index.html" aria-label="ACDI, Advanced Clinical Design Institute, home">
-        <img src="assets/img/acdi-mark-144.png" alt="" width="46" height="46">
+        <img src="assets/img/acdi-mark-144.jpg" alt="" width="46" height="46">
         <span class="lockup__word">ACDI</span>
         <span class="lockup__desc">Advanced Clinical<br>Design Institute</span>
       </a>
@@ -69,7 +70,7 @@
       </div>
       <div class="hero__art">
         <span class="hero__arc"></span>
-        <img class="hero__photo" src="assets/img/photo-hero-team.jpg" width="1203" height="853" fetchpriority="high" alt="A doctor and nurses rush a patient on a stretcher through a hospital.">
+        <picture><source type="image/avif" srcset="assets/img/photo-hero-team-640.avif 640w, assets/img/photo-hero-team.avif 1203w" sizes="(max-width: 1040px) 100vw, 53vw"><img class="hero__photo" src="assets/img/photo-hero-team.jpg" srcset="assets/img/photo-hero-team-640.jpg 640w, assets/img/photo-hero-team.jpg 1203w" sizes="(max-width: 1040px) 100vw, 53vw" width="1203" height="853" fetchpriority="high" alt="A doctor and nurses rush a patient on a stretcher through a hospital."></picture>
       </div>
     </section>
 
@@ -81,7 +82,7 @@
             <p class="statement">Healthcare environments profoundly affect care. The professionals who shape them do not consistently experience the clinical realities and consequences of their decisions.</p>
             <p class="why__intro body-soft">Healthcare-design expertise is too often built through siloed, indirect, and precedent-based learning. When that learning stops short of clinical reality, the effects travel.</p>
           </div>
-          <figure class="photo why__photo"><img src="assets/img/photo-corridor.jpg" width="1280" height="853" alt="Blurred staff move a patient on a stretcher along a hospital corridor." loading="lazy" decoding="async"></figure>
+          <figure class="photo why__photo"><picture><source type="image/avif" srcset="assets/img/photo-corridor-640.avif 640w, assets/img/photo-corridor.avif 1280w" sizes="(max-width: 760px) 100vw, 40vw"><img src="assets/img/photo-corridor.jpg" srcset="assets/img/photo-corridor-640.jpg 640w, assets/img/photo-corridor.jpg 1280w" sizes="(max-width: 760px) 100vw, 40vw" width="1280" height="853" alt="Blurred staff move a patient on a stretcher along a hospital corridor." loading="lazy" decoding="async"></picture></figure>
         </div>
         <ol class="cascade" aria-label="How the gap carries through to patients">
           <li style="--i:0">Accepted solutions and accepted mistakes are repeated.</li>
@@ -208,7 +209,7 @@
           </div>
         </div>
       </div>
-      <img class="closing__mark" src="assets/img/acdi-mark-840.jpg" alt="" width="840" height="840" loading="lazy" decoding="async">
+      <picture><source type="image/avif" srcset="assets/img/acdi-mark-840-420.avif 420w, assets/img/acdi-mark-840.avif 840w" sizes="420px"><img class="closing__mark" src="assets/img/acdi-mark-840.jpg" srcset="assets/img/acdi-mark-840-420.jpg 420w, assets/img/acdi-mark-840.jpg 840w" sizes="420px" alt="" width="840" height="840" loading="lazy" decoding="async"></picture>
     </section>
   </main>
 
@@ -217,7 +218,7 @@
       <div class="site-foot__top">
         <div>
           <a class="lockup" href="index.html" aria-label="ACDI, Advanced Clinical Design Institute, home">
-            <img src="assets/img/acdi-mark-144.png" alt="" width="46" height="46" loading="lazy" decoding="async">
+            <img src="assets/img/acdi-mark-144.jpg" alt="" width="46" height="46" loading="lazy" decoding="async">
             <span class="lockup__word">ACDI</span>
             <span class="lockup__desc">Advanced Clinical<br>Design Institute</span>
           </a>
@@ -240,6 +241,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/site.js?v=6"></script>
+  <script src="assets/js/site.js?v=7" defer></script>
 </body>
 </html>
